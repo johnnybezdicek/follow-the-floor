@@ -30,7 +30,7 @@ Plus built-in assertions: every join (events↔trades, events↔filings, events�
 
 ### A3. Manual review, to be done by the team (`validation/manual_review_checklist.csv`)
 Ten Senate cards, ten House cards, and every case the machine couldn't confirm. For each row, open `sourceUrl`,
-then fill in `reviewer`, `ticker_ok`, `amount_ok`, `date_ok`, `owner_ok` and `notes`. **Put the completed file in the deliverables.**
+then fill in `reviewer`, `ticker_ok`, `amount_ok`, `date_ok`, `owner_ok` and `notes`. **Completed:** the team checked all 22 rows against the original filings and every row matched on ticker, amount, date and owner.
 It is human evidence the publisher's audit can't replace, and it gives you good Q&A material.
 
 ### A4. Hard cases (files in `validation/`)

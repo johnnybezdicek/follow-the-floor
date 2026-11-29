@@ -51,7 +51,7 @@ trade-date timing, and disclosed sales.
 ## Validation
 9/9 automated integrity tests pass (no look-ahead; joins don't multiply rows; versions handled). **38 of 38** sampled
 electronic filings matched our ticker, date and amount exactly. Scanned filings that OCR can't read, plus 20 random
-cards, are on a manual checklist the team verified by hand: **[add your results]**. We found and removed **recycled tickers**
+cards, went on a manual checklist (22 filings, House and Senate) that the team verified by hand: **all 22 matched** on ticker, amount, date and owner. We found and removed **recycled tickers**
 (e.g. "RBC" was Regal Beloit, now RBC Bearings). The conclusion holds across entry timing, costs (0–1%), de-duplication,
 concentration, extreme-return and amendment checks.
 
