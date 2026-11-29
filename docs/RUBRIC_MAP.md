@@ -22,5 +22,5 @@
 - [x] Each teammate completes about 5 rows of `validation/manual_review_checklist.csv` (open the PDF and check the ticker, amount, date and owner).
 - [ ] Rewrite the executive summary in your own words (manual-check results are already added).
 - [ ] Each person writes their GenAI reflection.
-- [ ] Deploy to Vercel and put the URL in the README and on the slides.
+- [x] Deploy to Vercel (https://follow-the-floor.vercel.app). Put the URL and a QR code on the slides.
 - [ ] Everyone plays at least 3 rounds and reads the Truth and Method pages, so anyone can answer any Q&A question.
