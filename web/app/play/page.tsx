@@ -1,7 +1,9 @@
 "use client";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { LineChart } from "@/components/Charts";
+import MoneyRain from "@/components/MoneyRain";
+import Tutorial, { tutorialSeen } from "@/components/Tutorial";
 import {
   OWNER_LABEL, STAKE, amountRange, badge, downloadCsv, fmtDate, money, monkeyPercentile, pct, sample, saveRound,
   scorePlay, useJson,
@@ -30,6 +32,8 @@ export default function PlayPage() {
   const [i, setI] = useState(0);
   const [plays, setPlays] = useState<Play[]>([]);
   const [revealed, setRevealed] = useState(false);
+  const [tut, setTut] = useState<{ open: boolean; thenStart: boolean }>({ open: false, thenStart: false });
+  const [burst, setBurst] = useState(0);
 
   const matching = useMemo(() => (cards ? applyFilters(cards, f) : []), [cards, f]);
   const members = useMemo(() => (cards ? Array.from(new Set(cards.map((c) => c.member))).sort() : []), [cards]);
@@ -41,8 +45,20 @@ export default function PlayPage() {
     setDeck(sample(matching, ROUND)); setI(0); setPlays([]); setRevealed(false);
     window.scrollTo({ top: 0 });
   }
+  function deal() {
+    // First-time players get the quick tutorial, then the round starts.
+    if (!tutorialSeen()) setTut({ open: true, thenStart: true });
+    else start();
+  }
+  function closeTutorial() {
+    const go = tut.thenStart;
+    setTut({ open: false, thenStart: false });
+    if (go) start();
+  }
   function decide(d: Decision) {
-    setPlays((p) => [...p, scorePlay(deck![i], d, f.h)]); setRevealed(true);
+    const play = scorePlay(deck![i], d, f.h);
+    setPlays((p) => [...p, play]); setRevealed(true);
+    if (play.correct) setBurst((b) => b + 1);
   }
   function next() {
     setRevealed(false);
@@ -90,12 +106,14 @@ export default function PlayPage() {
             <span className="muted small">{matching.length.toLocaleString()} matching cards
               {matching.length > 0 && matching.length < ROUND && ` — round will have ${matching.length}`}</span>
             <div className="row">
+              <button className="btn" onClick={() => setTut({ open: true, thenStart: false })}>❓ How to play</button>
               <button className="btn" onClick={() => setF(DEFAULT)}>Reset</button>
-              <button className="btn primary" disabled={!matching.length} onClick={start}>▶ Deal {Math.min(ROUND, matching.length)} cards</button>
+              <button className="btn primary" disabled={!matching.length} onClick={deal}>▶ Deal {Math.min(ROUND, matching.length)} cards</button>
             </div>
           </div>
           {!matching.length && <p className="badtxt small">No cards match those filters. Loosen one and try again.</p>}
         </div>
+        <Tutorial open={tut.open} onClose={closeTutorial} />
       </div>
     );
   }
@@ -103,12 +121,14 @@ export default function PlayPage() {
   // ------------------------------------------------------------ done -----
   if (i >= deck.length) return <RoundSummary plays={plays} h={f.h} onAgain={start} onSetup={() => setDeck(null)} />;
 
+
   // ------------------------------------------------------------ card -----
   const c = deck[i];
   const play = revealed ? plays[plays.length - 1] : null;
   const total = plays.reduce((a, p) => a + p.dollars, 0);
   return (
     <div className="wrap narrow" style={{ paddingTop: "1.5rem" }}>
+      <MoneyRain burstKey={burst} />
       <div className="row" style={{ justifyContent: "space-between", marginBottom: ".5rem" }}>
         <span className="small muted">Card {i + 1} of {deck.length} · holding {HORIZON_LABEL[f.h]}</span>
         <span className={"small tnum " + (total >= 0 ? "goodtxt" : "badtxt")} style={{ fontWeight: 700 }}>Round: {money(total)} vs SPY</span>
@@ -142,8 +162,8 @@ export default function PlayPage() {
 
         {!revealed ? (
           <div className="row" style={{ marginTop: "1.2rem" }}>
-            <button className="btn skip" onClick={() => decide("skip")}>🔴 Skip it</button>
-            <button className="btn copy" onClick={() => decide("copy")}>🟢 Copy it</button>
+            <button className="btn skip" onClick={() => decide("skip")}>✖ Skip it</button>
+            <button className="btn copy" onClick={() => decide("copy")}>✔ Copy it</button>
           </div>
         ) : (
           <Reveal c={c} play={play!} h={f.h} onNext={next} last={i + 1 >= deck.length} />
@@ -164,7 +184,7 @@ function Reveal({ c, play, h, onNext, last }: { c: Card; play: Play; h: Horizon;
       <div className={"result " + (win ? "win" : "lose")}>
         <div style={{ fontSize: "1.8rem" }} aria-hidden>{win ? "✅" : "❌"}</div>
         <div>
-          <div className="big">{win ? "Good call" : "Bad call"} · {play.decision === "copy" ? money(play.dollars) : "$0"} vs SPY</div>
+          <div className="big">{win ? <span className="cashpop">💵 Good call</span> : "Bad call"} · {play.decision === "copy" ? money(play.dollars) : "$0"} vs SPY</div>
           <div className="tnum">
             {c.ticker} {pct(r.stock)} vs SPY {pct(r.spy)} over {HORIZON_LABEL[h]} →{" "}
             <strong>{pct(r.excess)}</strong> after 0.2% trading cost.
@@ -202,8 +222,11 @@ function RoundSummary({ plays, h, onAgain, onSetup }: { plays: Play[]; h: Horizo
   const copyAll = plays.reduce((a, p) => a + (p.card.returns[h].excess ?? 0) * STAKE, 0);
   const pctile = useMemo(() => monkeyPercentile(plays.map((p) => p.card), h, dollars), [plays, h, dollars]);
   const b = badge(dollars, correct, plays.length);
+  const [rain, setRain] = useState(0);
+  useEffect(() => { if (dollars > 0) setRain(1); }, [dollars]);
   return (
     <div className="wrap narrow" style={{ paddingTop: "2rem" }}>
+      <MoneyRain burstKey={rain} big />
       <div className="panel pop" style={{ textAlign: "center" }}>
         <div style={{ fontSize: "3rem" }} aria-hidden>{b.icon}</div>
         <div className="kicker">Round complete</div>

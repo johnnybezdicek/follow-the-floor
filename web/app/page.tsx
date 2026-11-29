@@ -13,7 +13,7 @@ export default function Home() {
     <div className="wrap">
       <section className="hero">
         <div className="kicker">A game built on real congressional disclosures</div>
-        <h1>Can you beat the market by copying Congress?</h1>
+        <h1>Can you beat the market by <span className="b">copying</span> <span className="r">Congress</span>?</h1>
         <p className="muted" style={{ fontSize: "1.15rem", maxWidth: 680 }}>
           Members of Congress must disclose their stock trades — but only <em>weeks later</em>. You'll see a real
           purchase exactly as the public saw it on the day it was filed. <strong>Copy it</strong> or <strong>skip it</strong>,
@@ -26,18 +26,18 @@ export default function Home() {
       </section>
 
       <div className="grid g3">
-        <div className="panel">
+        <div className="panel stripe-top">
           <div style={{ fontSize: "1.8rem" }}>🗂️</div>
           <h3>1 · Read the filing</h3>
           <p className="muted">Who bought, how much (a range — never an exact amount), when they traded, when they told the public,
             and how far the stock already moved in between.</p>
         </div>
-        <div className="panel">
-          <div style={{ fontSize: "1.8rem" }}>🟢🔴</div>
+        <div className="panel stripe-top">
+          <div style={{ fontSize: "1.8rem" }}>🔵🔴</div>
           <h3>2 · Copy or skip</h3>
           <p className="muted">Copy moves $1,000 of your index money into that stock the day after it was disclosed. Skip leaves it in SPY.</p>
         </div>
-        <div className="panel">
+        <div className="panel stripe-top">
           <div style={{ fontSize: "1.8rem" }}>📊</div>
           <h3>3 · See the truth</h3>
           <p className="muted">The reveal shows the stock against SPY, links to the original filing, and tells you whether coin-flipping would have done better.</p>

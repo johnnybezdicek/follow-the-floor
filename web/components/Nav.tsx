@@ -15,7 +15,7 @@ export default function Nav() {
       <div className="wrap">
         <Link href="/" className="logo">
           <span className="dot" aria-hidden>🏛️</span>
-          <span><span className="word">Follow the </span><span style={{ color: "var(--gold)" }}>Floor</span></span>
+          <span><span className="word">Follow the </span><span style={{ color: "var(--red)" }}>Floor</span></span>
         </Link>
         <nav aria-label="Main">
           {LINKS.map((l) => (

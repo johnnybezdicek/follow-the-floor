@@ -120,7 +120,7 @@ export function ZeroBars({
     <div role="figure" aria-label={ariaLabel} className="zbars">
       {rows.map((r, i) => {
         const v = r.value ?? 0;
-        const color = r.highlight ? "var(--gold)" : v >= 0 ? "var(--series-stock)" : "var(--series-spy)";
+        const color = r.highlight ? "var(--brand)" : v >= 0 ? "var(--series-stock)" : "var(--series-spy)";
         return (
           <div key={r.label} className={"zrow" + (hover === i ? " on" : "")} tabIndex={0}
             onPointerEnter={() => setHover(i)} onPointerLeave={() => setHover(null)}
