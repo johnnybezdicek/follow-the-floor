@@ -1,0 +1,28 @@
+# Manually re-run the pipeline on the newest Hugging Face snapshot and commit the
+# refreshed JSON. Vercel redeploys automatically on the push.
+# Manual-only on purpose: numbers shouldn't change the night before a presentation.
+name: Refresh data
+on:
+  workflow_dispatch:
+    inputs:
+      revision:
+        description: "Hugging Face revision ('latest' or a commit sha)"
+        default: "latest"
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y poppler-utils tesseract-ocr
+      - run: pip install -r requirements.txt
+      - run: python run_pipeline.py --revision "${{ inputs.revision }}"
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/snapshot data/sample data/processed validation web/public/data
+          git commit -m "Refresh data (${{ inputs.revision }})" || echo "no changes"
+          git push

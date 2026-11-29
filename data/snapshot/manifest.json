@@ -1,0 +1,344 @@
+{
+  "dataset": "austin-starks/congressional-stock-trades",
+  "revision": "bf234256cfcd1c5e304c01c23471416239fc4488",
+  "revisionLastModified": "2026-11-29T20:20:26.000Z",
+  "downloadedAt": "2026-11-29T22:07:01+00:00",
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "files": [
+    {
+      "source": "README.md",
+      "local": "data/raw/hf/README.md",
+      "status": "cached",
+      "bytes": 5611,
+      "sha256": "7a101c1e515c164503ddc1dcf9347d87eec10e5e580198c02017fb6177267ba1"
+    },
+    {
+      "source": "METHODOLOGY.md",
+      "local": "data/raw/hf/METHODOLOGY.md",
+      "status": "cached",
+      "bytes": 5806,
+      "sha256": "8560a3111f3e50f3827303a4d9088e26f9b8279a29adc8770943a6f04ea31e9d"
+    },
+    {
+      "source": "LICENSE_DATA.md",
+      "local": "data/raw/hf/LICENSE_DATA.md",
+      "status": "cached",
+      "bytes": 1060,
+      "sha256": "c17c240ce353c41e924e9cb22017c8c497b8bdc6125af4c7c14dcb264c51c2c8"
+    },
+    {
+      "source": "snapshot.json",
+      "local": "data/raw/hf/snapshot.json",
+      "status": "cached",
+      "bytes": 34422,
+      "sha256": "60227d3e61e69d632c7645c486b43c310323c29e0cc97e982b8f586136aca36c"
+    },
+    {
+      "source": "data/political_trade_events/2019-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trade_events/2019.parquet",
+      "status": "cached",
+      "table": "political_trade_events",
+      "year": 2019,
+      "bytes": 300180,
+      "sha256": "a8251c1fcc67ada065258cf89c5610dc8195b5e3222d62b5b791b6b6b9aa9091"
+    },
+    {
+      "source": "data/political_trade_events/2020-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trade_events/2020.parquet",
+      "status": "cached",
+      "table": "political_trade_events",
+      "year": 2020,
+      "bytes": 344905,
+      "sha256": "173aefe7fa521ed029ccc9d46740754dbb7199f55377e566847d8a06dc7b568e"
+    },
+    {
+      "source": "data/political_trade_events/2021-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trade_events/2021.parquet",
+      "status": "cached",
+      "table": "political_trade_events",
+      "year": 2021,
+      "bytes": 268937,
+      "sha256": "b685a081b1d682afa0f90aaa8db69d96b7bb0df25eddc15561a42d39eaa91dd7"
+    },
+    {
+      "source": "data/political_trade_events/2022-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trade_events/2022.parquet",
+      "status": "cached",
+      "table": "political_trade_events",
+      "year": 2022,
+      "bytes": 273828,
+      "sha256": "158de131779c17f331f623b7a162ee57bcf5775b51ed9bf89085aac7785d91c4"
+    },
+    {
+      "source": "data/political_trade_events/2023-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trade_events/2023.parquet",
+      "status": "cached",
+      "table": "political_trade_events",
+      "year": 2023,
+      "bytes": 236442,
+      "sha256": "8914221f4e63d02326e4c26165d97c8909e9a1d8c5e1cea7d57406dc7040924d"
+    },
+    {
+      "source": "data/political_trade_events/2024-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trade_events/2024.parquet",
+      "status": "cached",
+      "table": "political_trade_events",
+      "year": 2024,
+      "bytes": 192552,
+      "sha256": "9a35411b7b04eadefb95dbc03700711a58d8095638588297c94ec58d8ae4da6e"
+    },
+    {
+      "source": "data/political_trade_events/2025-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trade_events/2025.parquet",
+      "status": "cached",
+      "table": "political_trade_events",
+      "year": 2025,
+      "bytes": 270260,
+      "sha256": "32e00744a3b0df6b9b4d9adc94caafd0837e2d04bc9f03be759d9e2666d0c4ea"
+    },
+    {
+      "source": "data/political_trade_events/2026-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trade_events/2026.parquet",
+      "status": "cached",
+      "table": "political_trade_events",
+      "year": 2026,
+      "bytes": 233487,
+      "sha256": "7780523b7b28b59b3208e738e258fb643372ddd8516f1ec4bf1f9dfed12c532e"
+    },
+    {
+      "source": "data/political_trades/2019-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trades/2019.parquet",
+      "status": "cached",
+      "table": "political_trades",
+      "year": 2019,
+      "bytes": 343295,
+      "sha256": "5c466d6bd7e21f2767cbf6bbf6dbe40bdee4fbe47167be698fa86d80fb44d7df"
+    },
+    {
+      "source": "data/political_trades/2020-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trades/2020.parquet",
+      "status": "cached",
+      "table": "political_trades",
+      "year": 2020,
+      "bytes": 373744,
+      "sha256": "efae139bd0f6a98b5b6b530982fe40e3a2b37fbf5d557013792e9e6b71a8a47a"
+    },
+    {
+      "source": "data/political_trades/2021-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trades/2021.parquet",
+      "status": "cached",
+      "table": "political_trades",
+      "year": 2021,
+      "bytes": 312294,
+      "sha256": "af01568d0d80807ae06a2683a93c9cc9467396e769b56ccd6b5e939c54408acf"
+    },
+    {
+      "source": "data/political_trades/2022-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trades/2022.parquet",
+      "status": "cached",
+      "table": "political_trades",
+      "year": 2022,
+      "bytes": 300054,
+      "sha256": "697ea570ae05195d28264858505df28e80fa4735017fcb72a63d267a9eff901f"
+    },
+    {
+      "source": "data/political_trades/2023-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trades/2023.parquet",
+      "status": "cached",
+      "table": "political_trades",
+      "year": 2023,
+      "bytes": 256128,
+      "sha256": "b76391cabc7989814558345ec23ae25fa4f0879f5b64d446ea5cfa08160dbb89"
+    },
+    {
+      "source": "data/political_trades/2024-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trades/2024.parquet",
+      "status": "cached",
+      "table": "political_trades",
+      "year": 2024,
+      "bytes": 212626,
+      "sha256": "f66a16fe0cac7672cc206ee2d9711fcc59e565cc3647046596d413d9258b09d5"
+    },
+    {
+      "source": "data/political_trades/2025-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trades/2025.parquet",
+      "status": "cached",
+      "table": "political_trades",
+      "year": 2025,
+      "bytes": 283481,
+      "sha256": "f8daf87693b3a91bfa366aad0ccde30c15786715f1ed93133e671affd9657542"
+    },
+    {
+      "source": "data/political_trades/2026-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_trades/2026.parquet",
+      "status": "cached",
+      "table": "political_trades",
+      "year": 2026,
+      "bytes": 256008,
+      "sha256": "499348ede49a96f6386da76c454189cb1ad2ad38dc73c893ad654bf2031e391f"
+    },
+    {
+      "source": "data/political_filings/2019-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_filings/2019.parquet",
+      "status": "cached",
+      "table": "political_filings",
+      "year": 2019,
+      "bytes": 119814,
+      "sha256": "40a8128e4f70823c5e87f04c22fd24a2c6b5ab1cc7a7690d8d07c99557336ff0"
+    },
+    {
+      "source": "data/political_filings/2020-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_filings/2020.parquet",
+      "status": "cached",
+      "table": "political_filings",
+      "year": 2020,
+      "bytes": 115367,
+      "sha256": "e584d87c7c2062a239106e3398acd9a2171271148688ed6417e7c903915338df"
+    },
+    {
+      "source": "data/political_filings/2021-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_filings/2021.parquet",
+      "status": "cached",
+      "table": "political_filings",
+      "year": 2021,
+      "bytes": 104007,
+      "sha256": "adbacd033b5c93f0fdf5fedb0be49ce66d9d7b1a4aadcfe518ef5422ca5f4688"
+    },
+    {
+      "source": "data/political_filings/2022-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_filings/2022.parquet",
+      "status": "cached",
+      "table": "political_filings",
+      "year": 2022,
+      "bytes": 94016,
+      "sha256": "271bd9db19a1c2d67132f104c289c94bc3cf198fc283c0fa94a86134be0ffd5d"
+    },
+    {
+      "source": "data/political_filings/2023-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_filings/2023.parquet",
+      "status": "cached",
+      "table": "political_filings",
+      "year": 2023,
+      "bytes": 76599,
+      "sha256": "e17d3f73a1667ce6d9badee88def64ac4b98fbe6df3ed2b558f0e623cee6505c"
+    },
+    {
+      "source": "data/political_filings/2024-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_filings/2024.parquet",
+      "status": "cached",
+      "table": "political_filings",
+      "year": 2024,
+      "bytes": 73826,
+      "sha256": "6bad96acca862fe43443a25bb96e7ed5c01d8039e4845c951fb6e4624aecc103"
+    },
+    {
+      "source": "data/political_filings/2025-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_filings/2025.parquet",
+      "status": "cached",
+      "table": "political_filings",
+      "year": 2025,
+      "bytes": 89388,
+      "sha256": "ccd8334609dc56e68d95302164677670a41023b3b6c7216f03b02f285a9df547"
+    },
+    {
+      "source": "data/political_filings/2026-00000-of-00001.parquet",
+      "local": "data/raw/hf/political_filings/2026.parquet",
+      "status": "cached",
+      "table": "political_filings",
+      "year": 2026,
+      "bytes": 83109,
+      "sha256": "5c16333e58acddbed6fedec4253a9a9d5b61da2e2608ca6380b9002681a3132f"
+    },
+    {
+      "source": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
+      "local": "data/raw/legislators/legislators-current.json",
+      "status": "cached",
+      "table": "legislators-current",
+      "bytes": 1469059,
+      "sha256": "ae8cb9477c48715df71a7d860854229d799dc90a254d61badc1efb770f892b2c"
+    },
+    {
+      "source": "https://unitedstates.github.io/congress-legislators/legislators-historical.json",
+      "local": "data/raw/legislators/legislators-historical.json",
+      "status": "cached",
+      "table": "legislators-historical",
+      "bytes": 13483039,
+      "sha256": "25187633f3215a096fe9d14d8a40db1fb0841ab1d24c6da52da3a80c93698cbc"
+    }
+  ],
+  "publisherSnapshot": {
+    "generatedAt": "2026-11-29T20:20:06.922Z",
+    "auditPassed": true,
+    "failedShareByYear": {
+      "2012": 0,
+      "2013": 0,
+      "2014": 0,
+      "2015": 0,
+      "2016": 0,
+      "2017": 0,
+      "2018": 0,
+      "2019": 0,
+      "2020": 0.0010940919037199124,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "freshness": {
+      "house": {
+        "docId": "20036908",
+        "filingDate": "2026-11-24",
+        "availableAt": "2026-11-25T04:59:59.999Z",
+        "processedAt": "2026-11-26T10:59:57.206Z",
+        "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf"
+      },
+      "senate": {
+        "docId": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
+        "filingDate": "2026-11-25",
+        "availableAt": "2026-11-26T04:59:59.999Z",
+        "processedAt": "2026-11-26T10:59:57.206Z",
+        "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/"
+      }
+    }
+  },
+  "pipelineRunAt": "2026-11-29T22:07:33+00:00",
+  "priceSource": {
+    "provider": "Yahoo Finance chart API (adjusted close)",
+    "symbols_requested": 2911,
+    "symbols_ok": 2362,
+    "latest_price_date": "2026-11-27"
+  },
+  "clean_log": {
+    "raw_rows": {
+      "political_trade_events": 113533,
+      "political_trades": 116364,
+      "political_filings": 5884
+    },
+    "events_without_source_row": 0,
+    "events_unique": 113433,
+    "events_amended": 98,
+    "party_match": {
+      "term_on_date": 113419,
+      "nearest_term": 14
+    },
+    "asset_class_counts": {
+      "stock": 90249,
+      "non_public": 9721,
+      "other_security": 8116,
+      "no_ticker": 2380,
+      "option": 1925,
+      "fund": 1042
+    }
+  }
+}

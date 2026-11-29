@@ -1,0 +1,41 @@
+eventId,member,ticker,tradeDate,amountLow,amountHigh,owner,amended,sourceUrl,method,ticker_found,name_found,date_found,amount_found,status
+house:20019267:2,Daniel Meuser,GOOGL,2020-03-26,1001,15000,dependent_child,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019267.pdf,text_layer,True,True,True,True,match
+house:20021233:3,Lois Frankel,GD,2022-05-18,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021233.pdf,text_layer,True,True,True,True,match
+house:20034221:4,Ed Case,AAPL,2025-05-15,1001,15000,spouse,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034221.pdf,text_layer,True,True,True,True,match
+house:20018054:2,James Comer,AMZN,2025-01-02,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20018054.pdf,text_layer,True,True,True,True,match
+house:8217659:56,Michael T. McCaul,AON,2020-08-06,100001,250000,dependent_child,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/8217659.pdf,ocr,False,False,False,False,no_match
+house:20017977:0,Lloyd Doggett,KO,2020-12-16,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20017977.pdf,text_layer,True,True,True,True,match
+house:20018350:10,John H. Rutherford,NCLH,2021-03-01,15001,50000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20018350.pdf,text_layer,True,True,True,True,match
+house:20027837:7,William R. Keating,MSFT,2025-02-05,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027837.pdf,text_layer,True,True,True,True,match
+house:20020753:1,John H. Rutherford,RIO,2022-03-01,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020753.pdf,text_layer,True,True,True,True,match
+house:20019858:0,John H. Rutherford,BMY,2020-07-21,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019858.pdf,text_layer,True,True,True,True,match
+house:20025679:41,Kathy E. Manning,MA,2024-07-02,1001,15000,spouse,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025679.pdf,text_layer,True,True,True,True,match
+house:20016827:21,Lois Frankel,SO,2020-06-10,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/20016827.pdf,text_layer,True,True,True,True,match
+house:20019267:18,Daniel Meuser,MSFT,2020-03-26,15001,50000,dependent_child,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019267.pdf,text_layer,True,True,True,True,match
+house:20018921:0,Kathy Castor,BRK-B,2021-05-21,1001,15000,joint,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20018921.pdf,text_layer,True,True,True,True,match
+house:20020251:26,"Donald S. Beyer, Jr.",VZ,2022-01-27,1001,15000,joint,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020251.pdf,text_layer,True,True,True,True,match
+house:20018188:54,Peter Meijer,TCEHY,2021-01-28,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20018188.pdf,text_layer,True,True,True,True,match
+house:20022531:4,Josh Gottheimer,AMD,2023-02-13,1001,15000,joint,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022531.pdf,text_layer,True,True,True,True,match
+house:20027879:52,Jefferson Shreve,QCOM,2025-02-24,15001,50000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027879.pdf,text_layer,True,True,True,True,match
+house:20033746:0,Tim Moore,CBRL,2025-12-31,15001,50000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033746.pdf,text_layer,True,True,True,True,match
+house:20033619:124,"Gilbert Ray Cisneros, Jr.",PG,2025-11-18,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf,text_layer,True,True,True,True,match
+house:20019227:1,August Pfluger,FNF,2021-03-31,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019227.pdf,text_layer,True,True,True,True,match
+house:20033737:0,April McClain Delaney,TECH,2025-12-02,1001,15000,dependent_child,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033737.pdf,text_layer,True,True,True,True,match
+house:20000807:20,Rick Larsen,TGT,2022-10-05,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20000807.pdf,text_layer,True,True,True,True,match
+house:20029034:57,"Robert P. Bresnahan, Jr.",LULU,2025-02-25,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029034.pdf,text_layer,True,True,True,True,match
+house:20026731:8,Jared Moskowitz,GS,2025-01-15,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026731.pdf,text_layer,True,True,True,True,match
+house:20022697:3,Lloyd Doggett,PPG,2023-03-13,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022697.pdf,text_layer,True,True,True,True,match
+house:20021124:0,David B. McKinley,GPN,2022-05-20,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021124.pdf,text_layer,True,True,True,True,match
+house:20026202:3,Thomas R. Suozzi,NVDA,2024-10-24,15001,50000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026202.pdf,text_layer,True,True,True,True,match
+house:20024997:0,Lloyd Doggett,KO,2024-04-01,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20024997.pdf,text_layer,True,True,True,True,match
+house:20020423:53,Kathy E. Manning,SNAP,2021-11-24,1001,15000,joint,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020423.pdf,text_layer,True,True,True,True,match
+house:20023020:10,Dan Newhouse,BKNG,2022-03-08,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20023020.pdf,text_layer,True,True,True,True,match
+house:20018052:5,Robert J. Wittman,KMB,2020-07-02,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20018052.pdf,text_layer,True,True,True,True,match
+house:20030803:13,Cleo Fields,BMNR,2025-07-16,15001,50000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030803.pdf,text_layer,True,True,True,True,match
+house:20025059:0,"Thomas H. Kean, Jr.",ILMN,2024-04-19,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20025059.pdf,text_layer,True,True,True,True,match
+house:20021563:25,Josh Gottheimer,UNH,2022-07-27,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20021563.pdf,text_layer,True,True,True,True,match
+house:20026412:0,Michael Guest,AMZN,2024-11-08,1001,15000,dependent_child,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2024/20026412.pdf,text_layer,True,True,True,True,match
+house:20022265:4,Chris Jacobs,BRK-B,2022-12-12,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2023/20022265.pdf,text_layer,True,True,True,True,match
+house:20019379:145,Thomas R. Suozzi,DAN,2020-01-15,1001,15000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2021/20019379.pdf,text_layer,True,True,True,True,match
+house:20020573:33,Josh Gottheimer,UPS,2022-02-18,1001,15000,joint,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2022/20020573.pdf,text_layer,True,True,True,True,match
+house:8217634:11,Trey Hollingsworth,EPD,2020-08-18,250001,500000,not_indicated,False,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2020/8217634.pdf,ocr,False,True,False,False,partial_match

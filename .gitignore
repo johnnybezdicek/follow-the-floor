@@ -1,0 +1,15 @@
+# re-downloadable caches (checksums live in data/snapshot/manifest.json)
+data/raw/prices/
+data/raw/source_pdfs/
+data/raw/legislators/
+__pycache__/
+*.pyc
+.venv/
+# web
+web/node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
+.vercel
+.DS_Store

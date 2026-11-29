@@ -1,0 +1,146 @@
+{
+  "integrity_tests": [
+    {
+      "test": "One row per eventId after version selection",
+      "passed": true,
+      "detail": "113,433 events, 98 with >1 version"
+    },
+    {
+      "test": "Card decision uses first-disclosed version (no hindsight)",
+      "passed": true,
+      "detail": "every card's entry date is strictly after its disclosure date"
+    },
+    {
+      "test": "Amendments arrive after the original",
+      "passed": true,
+      "detail": "98 amended events; 38 changed ticker/amount/date/action"
+    },
+    {
+      "test": "Amount ranges are ordered (low <= high)",
+      "passed": true,
+      "detail": "640 open-ended/missing upper bounds kept as missing"
+    },
+    {
+      "test": "Missing owner is not recoded to 'self'",
+      "passed": true,
+      "detail": "owner mix in analysed purchases: {'spouse': 12032, 'dependent_child': 7200, 'not_indicated': 6182, 'joint': 4599, 'self': 103}"
+    },
+    {
+      "test": "Cards only contain common stock with a valid ticker",
+      "passed": true,
+      "detail": "asset_class == stock"
+    },
+    {
+      "test": "Benchmark (SPY) has a price on every trading day used",
+      "passed": true,
+      "detail": "1,800 trading days"
+    },
+    {
+      "test": "Cards have complete 1m/3m/6m returns",
+      "passed": true,
+      "detail": "1416 cards"
+    },
+    {
+      "test": "Repeated-looking rows are separate source rows (not double counts)",
+      "passed": true,
+      "detail": "2854 purchase events look alike (same member/ticker/date/owner/amount) but come from distinct filing rows; kept, since a filer can make several same-size buys in one day"
+    }
+  ],
+  "hard_cases": {
+    "amendments_changed": 38,
+    "extreme_return_rows": 39,
+    "hand_corrected_filing_rows": 983,
+    "owner_not_indicated_share": 0.2052729446141586,
+    "late_share": 0.11993624651348121,
+    "purchases_lost_to_missing_prices": 2455,
+    "top_missing_tickers": {
+      "MMC": 71,
+      "MMP": 55,
+      "CNHI": 54,
+      "ATVI": 48,
+      "WBA": 48,
+      "NLOK": 45,
+      "SQ": 44,
+      "FLT": 40,
+      "BK": 37,
+      "SIVB": 36,
+      "HOLX": 34,
+      "FI": 33,
+      "HBI": 32,
+      "FRC": 31,
+      "SHLX": 31
+    }
+  },
+  "source_check": {
+    "sampled": 40,
+    "status": {
+      "match": 38,
+      "no_match": 1,
+      "partial_match": 1
+    },
+    "by_method": {
+      "ocr": {
+        "n": 2,
+        "ticker": 0.0,
+        "ticker_or_name": 0.5,
+        "date": 0.0,
+        "amount": 0.0,
+        "all_three": 0.0
+      },
+      "text_layer": {
+        "n": 38,
+        "ticker": 1.0,
+        "ticker_or_name": 1.0,
+        "date": 1.0,
+        "amount": 1.0,
+        "all_three": 1.0
+      }
+    },
+    "not_fully_matched": [
+      {
+        "eventId": "house:8217659:56",
+        "member": "Michael T. McCaul",
+        "ticker": "AON",
+        "tradeDate": "2020-08-06",
+        "amountLow": 100001,
+        "amountHigh": 250000,
+        "owner": "dependent_child",
+        "amended": false,
+        "method": "ocr",
+        "ticker_found": false,
+        "name_found": false,
+        "date_found": false,
+        "amount_found": false,
+        "status": "no_match"
+      },
+      {
+        "eventId": "house:8217634:11",
+        "member": "Trey Hollingsworth",
+        "ticker": "EPD",
+        "tradeDate": "2020-08-18",
+        "amountLow": 250001,
+        "amountHigh": 500000,
+        "owner": "not_indicated",
+        "amended": false,
+        "method": "ocr",
+        "ticker_found": false,
+        "name_found": true,
+        "date_found": false,
+        "amount_found": false,
+        "status": "partial_match"
+      }
+    ]
+  },
+  "method": {
+    "baseline_dartboard": {
+      "reps": 200,
+      "mean_of_means": 0.013618885868976699,
+      "p5": 0.004434895775220338,
+      "p95": 0.02888888628885361,
+      "actual_mean": -0.002342160495115972,
+      "share_of_dartboards_beaten": 0.0,
+      "universe_size": 2149
+    },
+    "holdout_rule": "Tips found on disclosures <= 2022-12-31, confirmed on later disclosures."
+  }
+}
