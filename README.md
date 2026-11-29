@@ -49,7 +49,7 @@ python run_pipeline.py --help
 cd web
 npm install
 npm run dev        # http://localhost:3000
-npm run build      # static site in web/out
+npm run build      # production build (npm start to serve it)
 ```
 
 The web app only reads `web/public/data/*.json`, which is committed, so it runs without re-running the pipeline.

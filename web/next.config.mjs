@@ -1,8 +1,6 @@
-/** Static export: the whole app is plain files, so Vercel serves it from its CDN
- *  with no server code. The data pipeline writes JSON into public/data. */
+/** Standard Next.js build. Every page is pre-rendered at build time and the
+ *  data is static JSON in public/data, so Vercel serves it from its CDN. */
 const nextConfig = {
-  output: "export",
-  images: { unoptimized: true },
   trailingSlash: true,
 };
 export default nextConfig;
