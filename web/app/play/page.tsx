@@ -12,6 +12,7 @@ import { HORIZONS, HORIZON_LABEL, type Card, type Decision, type Horizon, type P
 
 const H_DAYS: Record<Horizon, number> = { "1m": 21, "3m": 63, "6m": 126 };
 const ROUND = 10;
+const absUsd = (x: number) => `$${Math.abs(Math.round(x)).toLocaleString()}`;
 
 interface Filters { h: Horizon; chamber: string; party: string; year: string; size: string; member: string }
 const DEFAULT: Filters = { h: "3m", chamber: "all", party: "all", year: "all", size: "any", member: "" };
@@ -184,12 +185,17 @@ function Reveal({ c, play, h, onNext, last }: { c: Card; play: Play; h: Horizon;
       <div className={"result " + (win ? "win" : "lose")}>
         <div style={{ fontSize: "1.8rem" }} aria-hidden>{win ? "✅" : "❌"}</div>
         <div>
-          <div className="big">{win ? <span className="cashpop">💵 Good call</span> : "Bad call"} · {play.decision === "copy" ? money(play.dollars) : "$0"} vs SPY</div>
+          <div className="big">
+            {win ? <span className="cashpop">💵 Good call</span> : "Bad call"} ·{" "}
+            {play.decision === "copy" ? `${money(play.dollars)} vs SPY`
+              : (r.excess ?? 0) <= 0 ? `Saved ${absUsd((r.excess ?? 0) * STAKE)} vs SPY` : `Missed ${absUsd((r.excess ?? 0) * STAKE)} vs SPY`}
+          </div>
           <div className="tnum">
             {c.ticker} {pct(r.stock)} vs SPY {pct(r.spy)} over {HORIZON_LABEL[h]} →{" "}
             <strong>{pct(r.excess)}</strong> after 0.2% trading cost.
-            {play.decision === "skip" && (r.excess ?? 0) > 0 && " Copying would have paid."}
-            {play.decision === "skip" && (r.excess ?? 0) <= 0 && " Skipping saved you money."}
+            {play.decision === "skip" && (r.excess ?? 0) > 0 && ` Copying would have made ${money((r.excess ?? 0) * STAKE)} more than SPY.`}
+            {play.decision === "skip" && (r.excess ?? 0) <= 0 && ` Copying would have trailed SPY by ${absUsd((r.excess ?? 0) * STAKE)}. You avoided it.`}
+            {play.decision === "skip" && <span className="muted small"> (Skipping keeps your $1,000 in SPY, so your score doesn't change.)</span>}
           </div>
         </div>
       </div>
@@ -253,7 +259,8 @@ function RoundSummary({ plays, h, onAgain, onSetup }: { plays: Play[]; h: Horizo
                 <td>{p.card.member}<div className="small muted">{p.card.party}-{p.card.state} · {fmtDate(p.card.disclosureDate)}</div></td>
                 <td>{p.correct ? "✅" : "❌"} {p.decision === "copy" ? "Copied" : "Skipped"}</td>
                 <td className="num">{pct(p.excess)}</td>
-                <td className="num">{p.decision === "copy" ? money(p.dollars) : "—"}</td>
+                <td className="num">{p.decision === "copy" ? money(p.dollars)
+                  : <span className="muted small">{p.excess <= 0 ? `dodged −${absUsd(p.excess * STAKE)}` : `missed +${absUsd(p.excess * STAKE)}`}</span>}</td>
                 <td><a href={p.card.sourceUrl} target="_blank" rel="noreferrer">PDF ↗</a></td>
               </tr>
             ))}
