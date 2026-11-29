@@ -57,7 +57,7 @@ The web app only reads `web/public/data/*.json`, which is committed, so it runs 
 ## Deploy to Vercel
 
 1. Push this repo to GitHub.
-2. In Vercel, **Add New → Project**, import the repo, and set **Root Directory = `web`**. The framework is detected as Next.js; `web/vercel.json` sets the output to `out`.
+2. In Vercel, **Add New → Project**, import the repo, and set **Root Directory = `web`**. The framework is detected as Next.js automatically; leave the build and output settings at their defaults.
 3. Deploy. No environment variables or server functions are needed (the site is fully static).
 
 To refresh the data later, use **Actions → Refresh data → Run workflow** (manual on purpose). The workflow commits new JSON and Vercel redeploys.
